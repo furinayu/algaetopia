@@ -1,0 +1,72 @@
+# Build & deploy Algaetopia to GitHub Pages
+#
+# Triggered on every push to `main`. The job:
+#   1. Checks out the repo *with* Git LFS so video/audio files are downloaded.
+#   2. Installs Node 20 + pnpm/npm and builds the Vite app with VITE_BASE
+#      pointing at "/<repo>/" so all asset URLs resolve correctly when the
+#      site is served from a sub-path.
+#   3. Uploads the resulting `dist/` directory as a Pages artifact.
+#   4. Publishes the artifact to GitHub Pages.
+
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# Required for the deploy step
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Allow only one concurrent deployment
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout (with LFS)
+        uses: actions/checkout@v4
+        with:
+          lfs: true
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build
+        env:
+          # Sub-path the site is served from (matches the GitHub Pages URL).
+          # github.event.repository.name is e.g. "algaetopia".
+          VITE_BASE: /${{ github.event.repository.name }}/
+        run: npm run build
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v4
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

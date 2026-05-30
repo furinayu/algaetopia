@@ -1,0 +1,285 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --bg0: #04121a;
+  --bg1: #06222b;
+  --glow: #2ff0c0;          /* legacy mint (used by Tailwind tokens) */
+  --hud:  #25fff6;          /* exact HUD cyan from Figma node fills */
+  --line: rgba(47, 240, 192, 0.25);
+  --hud-line: rgba(37, 255, 246, 0.45);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #04121a;
+  color: #dff5f0;
+  font-family: "Sora", "Space Grotesk", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-feature-settings: "ss01", "cv11";
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* ================================================================== */
+/*  KEYFRAMES                                                          */
+/* ================================================================== */
+
+/* ===== AAA-style visible animation curves ===== */
+
+@keyframes drift-x-slow {
+  0%   { transform: translateX(-9%)  translateY(0); }
+  50%  { transform: translateX( 9%)  translateY(-1.2%); }
+  100% { transform: translateX(-9%)  translateY(0); }
+}
+@keyframes drift-x-fast {
+  0%   { transform: translateX( 12%) translateY(0); }
+  50%  { transform: translateX(-12%) translateY( 1.2%); }
+  100% { transform: translateX( 12%) translateY(0); }
+}
+/* horizontal scroll wave bands — pure linear, never pauses */
+@keyframes water-scroll {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+/* vertical surface ripple — pushes water up & down */
+@keyframes water-rise {
+  0%, 100% { transform: translateY(0)    scaleY(1); }
+  50%      { transform: translateY(-8px) scaleY(1.03); }
+}
+@keyframes scale-breath {
+  0%, 100% { transform: scale(1.00); }
+  50%      { transform: scale(1.06); }
+}
+@keyframes caustic {
+  0%, 100% { opacity: 0.18; transform: translateX(-2%); }
+  50%      { opacity: 0.65; transform: translateX( 2%); }
+}
+@keyframes twinkle {
+  0%, 100% { opacity: 0.20; transform: scale(0.85); }
+  50%      { opacity: 1.00; transform: scale(1.25); }
+}
+@keyframes sweep {
+  0%   { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+@keyframes scanline {
+  0%   { transform: translateY(-100%); opacity: 0; }
+  10%  { opacity: 0.85; }
+  90%  { opacity: 0.85; }
+  100% { transform: translateY(100%); opacity: 0; }
+}
+@keyframes hud-pulse {
+  0%, 100% { opacity: 0.7; }
+  50%      { opacity: 1; }
+}
+/* gentle title float */
+@keyframes title-float {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-6px); }
+}
+
+/* ================================================================== */
+/*  REUSABLE UTILITY CLASSES                                           */
+/* ================================================================== */
+
+.water-layer-1   { animation: drift-x-slow 7s ease-in-out infinite;  will-change: transform; }
+.water-layer-2   { animation: drift-x-fast 9s ease-in-out infinite;  will-change: transform; }
+.water-scroll-1  { animation: water-scroll 14s linear infinite;       will-change: transform; }
+.water-scroll-2  { animation: water-scroll 22s linear infinite reverse; will-change: transform; }
+.water-rise      { animation: water-rise   5s ease-in-out infinite;  will-change: transform; }
+.water-caustic   { animation: caustic      4s ease-in-out infinite;  will-change: opacity, transform; }
+.bg-breath       { animation: scale-breath 11s ease-in-out infinite; will-change: transform; }
+.twinkle         { animation: twinkle      1.6s ease-in-out infinite; will-change: opacity, transform; }
+.scanline        { animation: scanline     2.8s linear infinite;     will-change: transform, opacity; }
+.hud-pulse       { animation: hud-pulse    3s ease-in-out infinite; }
+.title-float     { animation: title-float  6s ease-in-out infinite;  will-change: transform; }
+
+/* ================================================================== */
+/*  Main menu item (Slide 46) — Sora 700 (closest free match           */
+/*   to Figma's commercial FwTRIAL Push VAR)                           */
+/* ================================================================== */
+.figma-menu-item {
+  font-family: "Sora", "Space Grotesk", system-ui, sans-serif;
+  font-weight: 700;
+  font-size: 22px;
+  letter-spacing: 0.02em;
+  color: #ffffff;
+  background: transparent;
+  border: 0;
+  padding: 6px 30px;
+  cursor: pointer;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.7);
+  transition: letter-spacing 0.25s ease, transform 0.25s ease, text-shadow 0.25s ease;
+  white-space: nowrap;
+  position: relative;
+  overflow: hidden;
+}
+.figma-menu-item .figma-menu-label {
+  position: relative;
+  z-index: 2;
+  display: inline-block;
+}
+.figma-menu-item::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.18) 50%,
+    transparent 100%
+  );
+  transform: translateX(-100%);
+  z-index: 1;
+}
+.figma-menu-item:hover:not(:disabled)::before {
+  animation: sweep 0.75s ease-out;
+}
+.figma-menu-item:hover:not(:disabled) {
+  text-shadow: 0 0 16px rgba(255, 255, 255, 0.95), 0 2px 14px rgba(0, 0, 0, 0.65);
+  letter-spacing: 0.06em;
+}
+.figma-menu-item:hover:not(:disabled) .figma-menu-label {
+  transform: translateY(-1px);
+}
+.figma-menu-item .figma-menu-label {
+  transition: transform 0.25s ease;
+}
+.figma-menu-item:disabled { cursor: not-allowed; }
+
+/* ================================================================== */
+/*  HUD building blocks (game screen)                                  */
+/* ================================================================== */
+
+/* Diagonal danger stripes on a track */
+.track-stripes::before,
+.track-stripes::after {
+  content: "";
+  position: absolute;
+  top: 0; bottom: 0;
+  width: 15%;
+  z-index: 1;
+  background: repeating-linear-gradient(
+    45deg,
+    rgba(255, 90, 106, 0.22),
+    rgba(255, 90, 106, 0.22) 4px,
+    transparent 4px,
+    transparent 8px
+  );
+}
+.track-stripes::before { left: 0; }
+.track-stripes::after { right: 0; }
+
+/* ================================================================== */
+/*  CYBERPUNK / FIGMA HIGH-FI EXTRAS                                   */
+/* ================================================================== */
+
+@keyframes pulse-danger {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: 0.5; }
+}
+.animate-pulse-danger { animation: pulse-danger 1.2s ease-in-out infinite; }
+
+/* slow rotating radar sweep — used on logo / vital panel decorations */
+@keyframes radar-sweep {
+  0%   { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+.radar-sweep { animation: radar-sweep 8s linear infinite; transform-origin: center; }
+
+/* horizontal data-stream drift */
+@keyframes data-drift {
+  0%   { background-position: 0 0; }
+  100% { background-position: 200px 0; }
+}
+.data-drift {
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(37, 255, 246, 0.15) 0,
+    rgba(37, 255, 246, 0.15) 2px,
+    transparent 2px,
+    transparent 6px
+  );
+  animation: data-drift 5s linear infinite;
+}
+
+/* live ticker — random short bars jumping */
+@keyframes ticker-jump {
+  0%, 100% { transform: scaleY(0.3); }
+  50%      { transform: scaleY(1); }
+}
+
+/* neon glow text helper */
+.neon-cyan {
+  color: #25fff6;
+  text-shadow: 0 0 8px rgba(37, 255, 246, 0.6), 0 0 16px rgba(37, 255, 246, 0.3);
+}
+.neon-amber {
+  color: #ffb454;
+  text-shadow: 0 0 8px rgba(255, 180, 84, 0.6), 0 0 16px rgba(255, 180, 84, 0.3);
+}
+
+/* horizontal moving scanline (slow, large, faint) */
+@keyframes scan-down-slow {
+  0%   { transform: translateY(-30%); opacity: 0; }
+  10%  { opacity: 0.6; }
+  90%  { opacity: 0.6; }
+  100% { transform: translateY(130%); opacity: 0; }
+}
+.scan-down-slow {
+  animation: scan-down-slow 9s linear infinite;
+  background: linear-gradient(
+    180deg,
+    transparent 0%,
+    rgba(37, 255, 246, 0.08) 40%,
+    rgba(37, 255, 246, 0.18) 50%,
+    rgba(37, 255, 246, 0.08) 60%,
+    transparent 100%
+  );
+  pointer-events: none;
+}
+
+/* Chevron tick row — used under section titles */
+@keyframes chev-flow {
+  0%   { opacity: 0.2; transform: translateX(-2px); }
+  50%  { opacity: 1;   transform: translateX( 2px); }
+  100% { opacity: 0.2; transform: translateX(-2px); }
+}
+.chev-flow > * {
+  animation: chev-flow 1.2s ease-in-out infinite;
+}
+.chev-flow > *:nth-child(1) { animation-delay: 0s; }
+.chev-flow > *:nth-child(2) { animation-delay: 0.15s; }
+.chev-flow > *:nth-child(3) { animation-delay: 0.30s; }
+.chev-flow > *:nth-child(4) { animation-delay: 0.45s; }
+
+/* Data-card hover lift */
+.data-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+.data-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px rgba(37, 255, 246, 0.25), inset 0 0 24px rgba(37, 255, 246, 0.10);
+  border-color: rgba(37, 255, 246, 0.85) !important;
+}
+
+/* Custom scrollbar for archive lists */
+.archive-scroll::-webkit-scrollbar { width: 6px; }
+.archive-scroll::-webkit-scrollbar-track { background: rgba(37, 255, 246, 0.05); }
+.archive-scroll::-webkit-scrollbar-thumb {
+  background: rgba(37, 255, 246, 0.35);
+  border-radius: 3px;
+}
+.archive-scroll::-webkit-scrollbar-thumb:hover { background: rgba(37, 255, 246, 0.6); }

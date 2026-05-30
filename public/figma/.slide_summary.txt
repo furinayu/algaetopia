@@ -1,0 +1,498 @@
+
+========== 671:695 : Slide 16:9 - 46 ==========
+总节点 9
+  文字: 6 处
+    "Continue" 18.0px 700 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-3163,-961)
+    "New Game" 18.0px 700 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-3171,-895)
+    "Options" 18.0px 700 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-3156,-830)
+    "Achievements" 18.0px 700 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-3194,-765)
+    "Database" 18.0px 700 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-3167,-700)
+    "Quit Game" 18.0px 700 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-3170,-635)
+  图片: 1 处
+    ref=461643b81f2d on start_view_ps2 1 [1920x1080]
+  椭圆/矩形/向量: 见详情
+
+========== 489:942 : Slide 16:9 - 44 ==========
+总节点 146
+  文字: 35 处
+    "？" 20.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-2250,3677)
+    "DATA REPORT" 35.0px 400 font=FwTRIAL Push VAR color=rgba(37,255,246,1.00) pos=(-3924,3697)
+    "Visualization of Social Welfare Security" 18.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-3923,3752)
+    "Habitability" 14.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-2648,4427)
+    "Resident Satisfaction" 14.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-2648,4494)
+    "Resource Utilization " 14.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-2648,4561)
+    "0-2000" 12.0px 500 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-2447,4207)
+    "2000-4000" 12.0px 500 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-2447,4227)
+    "4000-6000" 12.0px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-2447,4247)
+    "6000-8000" 12.0px 500 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-2447,4268)
+    "8000-10000" 12.0px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-2447,4288)
+    "1000-12000" 12.0px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-2447,4308)
+    "12000+" 12.0px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-2447,4329)
+    "0" 12.0px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-2703,4022)
+    "200" 12.0px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-2717,3981)
+    "400" 12.0px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-2717,3939)
+    "600" 12.0px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-2717,3898)
+    "800" 12.0px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-2717,3857)
+    "1,000" 12.0px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-2725,3816)
+    "Jan" 12.001230239868164px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-2692,4034)
+    "Feb" 12.001230239868164px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-2653,4034)
+    "Mar" 12.001230239868164px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-2614,4034)
+    "Apr" 12.001230239868164px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-2572,4034)
+    "May" 12.001230239868164px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-2536,4034)
+    "Jun" 12.001230239868164px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-2493,4034)
+    "Jul" 12.001230239868164px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-2449,4034)
+    "Aug" 12.001230239868164px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-2415,4034)
+    "Sept" 12.001230239868164px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-2378,4034)
+    "Oct" 12.001230239868164px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-2334,4034)
+    "Nov" 12.001230239868164px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-2295,4034)
+  图片: 2 处
+    ref=fcc43cd0eb42 on render.usdrender_rop1.0001 1 [1920x1080]
+    ref=ab696eb6592a on 底图 [1163x654]
+  椭圆/矩形/向量: 见详情
+
+========== 706:710 : Slide 16:9 - 47 ==========
+总节点 389
+  文字: 80 处
+    "？" 20.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-222,4967)
+    "DATA REPORT" 35.0px 400 font=FwTRIAL Push VAR color=rgba(37,255,246,1.00) pos=(-1896,4987)
+    "0" 12.0px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-627,5316)
+    "200" 12.0px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-642,5279)
+    "400" 12.0px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-642,5242)
+    "600" 12.0px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-642,5205)
+    "800" 12.0px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-642,5167)
+    "1,000" 12.0px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-650,5130)
+    "Jan" 12.001230239868164px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-618,5327)
+    "Feb" 12.001230239868164px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-582,5326)
+    "Mar" 12.001230239868164px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-546,5326)
+    "Apr" 12.001230239868164px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-508,5327)
+    "May" 12.001230239868164px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-476,5327)
+    "Jun" 12.001230239868164px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-435,5327)
+    "Jul" 12.001230239868164px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-395,5327)
+    "Aug" 12.001230239868164px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-363,5326)
+    "Sept" 12.001230239868164px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-331,5327)
+    "Oct" 12.001230239868164px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-289,5326)
+    "Nov" 12.001230239868164px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-253,5326)
+    "Dec" 12.001230239868164px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-217,5326)
+    "Unboarding" 12.0px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-482,5363)
+    "Onboarding" 12.0px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-379,5363)
+    "0-2000" 12.0px 500 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-386,5483)
+    "2000-4000" 12.0px 500 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-386,5503)
+    "4000-6000" 12.0px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-386,5524)
+    "6000-8000" 12.0px 500 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-386,5545)
+    "8000-10000" 12.0px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-386,5566)
+    "1000-12000" 12.0px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-386,5587)
+    "12000+" 12.0px 400 font=PingFang SC color=rgba(255,255,255,1.00) pos=(-386,5608)
+    "Average Income" 14.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-729,5767)
+  图片: 7 处
+    ref=6e3b2e05a432 on render.usdrender_rop1.0001 1 [1920x1080]
+    ref=8d5cc94d681c on 3、生产系统 图像 [286x202]
+    ref=866eed60f744 on 图层 15 图像 [264x189]
+    ref=bc1d55372e80 on 5 回收 图像 [262x186]
+    ref=c8924c1f7c57 on 1研究 图像 [280x198]
+    ref=3975254af2cb on 2、能源 图像 [260x183]
+    ref=467bd2e4da40 on 6，交通 图像 [262x184]
+  椭圆/矩形/向量: 见详情
+
+========== 706:857 : Slide 16:9 - 48 ==========
+总节点 33
+  文字: 3 处
+    "？" 20.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-2226,4967)
+    "DATA REPORT" 35.0px 400 font=FwTRIAL Push VAR color=rgba(37,255,246,1.00) pos=(-3900,4987)
+    "Visualization of Social Welfare Security" 18.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-3899,5042)
+  图片: 1 处
+    ref=fcc43cd0eb42 on render.usdrender_rop1.0001 1 [1920x1080]
+  椭圆/矩形/向量: 见详情
+
+========== 753:599 : Slide 16:9 - 49 ==========
+总节点 442
+  文字: 93 处
+    "Dec.13 2060" 20.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(2213,2516)
+    "Energy Consumption " 18.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(3209,2618)
+    "Capacity" 18.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(2874,2618)
+    " Land Area" 18.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(3027,2618)
+    "Price" 18.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(2568,2618)
+    "Recreation Area" 32.0px 300 font=FwTRIAL Push VAR color=rgba(37,255,246,1.00) pos=(2505,2563)
+    "Search" 18.0px 300 font=FwTRIAL Push VAR color=rgba(143,143,143,1.00) pos=(3599,2617)
+    "BUY" 18.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(3743,3400)
+    "/ Function / Infrastructure" 15.0px 300 font=FwTRIAL Push VAR color=rgba(188,188,188,1.00) pos=(2814,2582)
+    "023" 12.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(2735,2740)
+    "219,256" 12.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(2592,2908)
+    "175,553,100" 18.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(2637,2944)
+    "2" 18.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(2753,2687)
+    "Aquatic Pavilion " 18.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(2565,2690)
+    "378" 12.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(2734,3092)
+    "226,689,034" 18.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(2626,3297)
+    "Aquatic Pavilion " 18.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(3319,2689)
+    "012" 12.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(3485,2740)
+    "095,658,069" 18.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(3375,2945)
+    "286" 12.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(3485,3092)
+    "341,335,167" 18.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(3385,3297)
+    "056" 12.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(2985,2740)
+    "231,503,367" 18.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(2885,2946)
+    "Aquatic Pavilion " 18.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(2817,2690)
+    "Aquatic Pavilion  " 18.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(2817,3042)
+    "Fitness Center" 18.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(3317,3041)
+    "076" 12.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(2985,3092)
+    "214,479,257" 18.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(2885,3297)
+    "Seaside Park" 18.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(3567,2689)
+    "054" 12.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(3736,2740)
+  图片: 12 处
+    ref=7f12ea130075 on Slide 16:9 - 49 [1920x1080]
+    ref=ab696eb6592a on 底图 [1920x1080]
+    ref=9b6a0d8293e4 on Rectangle 78 [203x207]
+    ref=687e33a9f76e on Rectangle 78 [203x207]
+    ref=a77482596968 on Rectangle 78 [203x207]
+    ref=be491ed5c38a on Rectangle 78 [203x207]
+    ref=5c166e509ad9 on Rectangle 78 [203x207]
+    ref=ae35315adddf on Rectangle 78 [203x207]
+  椭圆/矩形/向量: 见详情
+
+========== 522:943 : Slide 16:9 - 45 ==========
+总节点 509
+  文字: 87 处
+    "RESEARCH SYSTEM MENU" 35.0px 400 font=FwTRIAL Push VAR color=rgba(37,255,246,1.00) pos=(182,2452)
+    "03/12/2060" 18.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(184,2508)
+    "Energy Consumption " 18.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(1167,2618)
+    "Capacity" 18.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(832,2618)
+    " Land Area" 18.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(985,2618)
+    "Price" 18.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(526,2618)
+    "Recreation Area" 32.0px 300 font=FwTRIAL Push VAR color=rgba(37,255,246,1.00) pos=(463,2563)
+    "Search" 18.0px 300 font=FwTRIAL Push VAR color=rgba(143,143,143,1.00) pos=(1557,2617)
+    "BUY" 18.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(1701,3400)
+    "/ Function / Infrastructure" 15.0px 300 font=FwTRIAL Push VAR color=rgba(188,188,188,1.00) pos=(772,2582)
+    "Architecture" 18.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(524,2685)
+    "500" 12.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(693,2740)
+    "19,256" 18.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(558,2898)
+    "175,553,100" 18.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(593,2945)
+    "2" 18.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(709,2683)
+    "Architecture" 18.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(524,3037)
+    "500" 12.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(692,3092)
+    "19,256" 18.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(557,3250)
+    "175,553,100" 18.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(592,3297)
+    "Architecture" 18.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(1275,2685)
+    "500" 12.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(1443,2740)
+    "19,256" 18.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(1308,2898)
+    "175,553,100" 18.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(1343,2945)
+    "Architecture" 18.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(1274,3037)
+    "500" 12.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(1443,3092)
+    "19,256" 18.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(1308,3250)
+    "175,553,100" 18.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(1343,3297)
+    "Architecture" 18.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(775,2685)
+    "500" 12.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(943,2740)
+    "19,256" 18.0px 300 font=FwTRIAL Push VAR color=rgba(0,0,0,1.00) pos=(808,2898)
+  图片: 2 处
+    ref=7f12ea130075 on Slide 16:9 - 45 [1920x1080]
+    ref=ab696eb6592a on 底图 [1920x1080]
+  椭圆/矩形/向量: 见详情
+
+========== 788:710 : Slide 16:9 - 51 ==========
+总节点 189
+  文字: 37 处
+    "？" 20.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-4261,-45)
+    "Dec.13 2060" 18.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-5992,-2)
+    "Fund" 16.0px 400 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-5959,44)
+    "Population" 16.0px 400 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-5959,118)
+    "Algae" 16.0px 400 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-5959,82)
+    "1,256,348,39" 16.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-5868,48)
+    "3,175,948" 16.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-5837,85)
+    "1,125,6" 16.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-5807,119)
+    "Habitability" 14.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-4416,707)
+    "Resident Satisfaction" 14.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-4416,774)
+    "Resource Utilization " 14.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-4416,841)
+    "Energy Center Platform" 16.0px 400 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-4995,591)
+    "6980" 16.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-4963,619)
+    "Energy System" 12.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-5335,980)
+    "construction mode" 18.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-5190,-45)
+    "Constructable Architecture" 18.0px 400 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-5969,326)
+    "Energy Center Platform" 8.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-6018,491)
+    "Microalgae Energy Pool" 8.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-6018,629)
+    "Tidal Energy Pool" 8.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-5856,491)
+    "Community Power Generator" 8.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-5880,629)
+    "Temperature Difference Energy Pool" 8.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-5745,491)
+    "Transportation Power Generator" 8.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-5731,629)
+    "Central Control Center" 8.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-5560,491)
+    "Energy Storage Pool" 8.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-5555,629)
+    "Energy Center Platform" 11.0px 300 font=FwTRIAL Push VAR color=rgba(37,255,246,1.00) pos=(-5731,398)
+    "Construction Resources Cost" 8.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-5730,418)
+    "Community Advancement Metrics" 7.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-5730,481)
+    "Habitability" 6.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-5730,499)
+    "Resident Satisfaction" 6.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-5730,521)
+    "+10%" 6.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-5648,521)
+  图片: 16 处
+    ref=ab696eb6592a on 底图 [1920x1080]
+    ref=8d5cc94d681c on 3、生产系统 图像 [286x202]
+    ref=866eed60f744 on 图层 15 图像 [264x189]
+    ref=bc1d55372e80 on 5 回收 图像 [262x186]
+    ref=c8924c1f7c57 on 1研究 图像 [280x198]
+    ref=3975254af2cb on 2、能源 图像 [260x183]
+    ref=467bd2e4da40 on 6，交通 图像 [262x184]
+    ref=e58a41c4af0f on Rectangle 79 [104x106]
+  椭圆/矩形/向量: 见详情
+
+========== 788:954 : Slide 16:9 - 52 ==========
+总节点 9
+  文字: 6 处
+    "Continue" 18.0px 700 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(8776,-1314)
+    "New Game" 18.0px 700 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(8768,-1248)
+    "Options" 18.0px 700 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(8783,-1183)
+    "Achievements" 18.0px 700 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(8745,-1118)
+    "Database" 18.0px 700 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(8772,-1053)
+    "Quit Game" 18.0px 700 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(8769,-988)
+  图片: 1 处
+    ref=461643b81f2d on start_view_ps2 1 [1920x1080]
+  椭圆/矩形/向量: 见详情
+
+========== 483:413 : Slide 16:9 - 38 ==========
+总节点 84
+  文字: 15 处
+    "？" 20.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-2283,-45)
+    "Dec.13 2060" 18.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-4014,-2)
+    "Fund" 16.0px 400 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-3981,44)
+    "Population" 16.0px 400 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-3981,118)
+    "Algae" 16.0px 400 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-3981,82)
+    "1,256,348,39" 16.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-3890,48)
+    "3,175,948" 16.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-3859,85)
+    "1,125,6" 16.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-3829,119)
+    "Habitability" 14.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-2438,707)
+    "Resident Satisfaction" 14.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-2438,774)
+    "Resource Utilization " 14.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-2438,841)
+    "Energy Center Platform" 16.0px 400 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-3017,591)
+    "6980" 16.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-2985,619)
+    "Research System" 12.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-3500,970)
+    "construction mode" 18.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-3212,-45)
+  图片: 6 处
+    ref=d2ffdbcb2cca on 底图 [1920x1080]
+    ref=8d5cc94d681c on 3、生产系统 图像 [286x202]
+    ref=3975254af2cb on 2、能源 图像 [260x183]
+    ref=866eed60f744 on 图层 15 图像 [264x189]
+    ref=bc1d55372e80 on 5 回收 图像 [262x186]
+    ref=467bd2e4da40 on 6，交通 图像 [262x184]
+  椭圆/矩形/向量: 见详情
+
+========== 484:253 : Slide 16:9 - 41 ==========
+总节点 88
+  文字: 15 处
+    "？" 20.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-236,1180)
+    "Dec.13 2060" 18.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-1967,1223)
+    "Fund" 16.0px 400 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-1934,1269)
+    "Population" 16.0px 400 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-1934,1343)
+    "Algae" 16.0px 400 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-1934,1307)
+    "1,256,348,39" 16.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-1843,1273)
+    "3,175,948" 16.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-1812,1310)
+    "1,125,6" 16.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-1782,1344)
+    "Habitability" 14.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-391,1932)
+    "Resident Satisfaction" 14.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-391,1999)
+    "Resource Utilization " 14.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-391,2066)
+    "Energy Center Platform" 16.0px 400 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-970,1816)
+    "6980" 16.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-938,1844)
+    "Living System" 12.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-1043,2195)
+    "construction mode" 18.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-1165,1180)
+  图片: 7 处
+    ref=d2ffdbcb2cca on 底图 [1920x1080]
+    ref=8d5cc94d681c on 3、生产系统 图像 [286x202]
+    ref=c8924c1f7c57 on 1研究 图像 [280x198]
+    ref=3975254af2cb on 2、能源 图像 [260x183]
+    ref=866eed60f744 on 图层 15 图像 [264x189]
+    ref=bc1d55372e80 on 5 回收 图像 [262x186]
+    ref=467bd2e4da40 on 6，交通 图像 [262x184]
+  椭圆/矩形/向量: 见详情
+
+========== 489:164 : Slide 16:9 - 42 ==========
+总节点 39
+  文字: 6 处
+    "CONSTRUCTION SYSTEM MENU" 35.0px 400 font=FwTRIAL Push VAR color=rgba(37,255,246,1.00) pos=(-3947,2445)
+    "Housing" 18.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-3994,2586)
+    "Infrastructure" 18.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-3994,2634)
+    " Function" 18.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-3980,2685)
+    "Park Area" 18.0px 300 font=FwTRIAL Push VAR color=rgba(255,255,255,1.00) pos=(-3921,2737)
+    "◇" 12.0px 400 font=Inter color=rgba(255,255,255,1.00) pos=(-3944,2743)
+  图片: 2 处
+    ref=d2ffdbcb2cca on 底图 [1920x1080]
+    ref=6bc89c903039 on WechatIMG484 1 [2060x1134]
+  椭圆/矩形/向量: 见详情
+
+========== 2131:984 : Community System Introduction ==========
+总节点 99
+  文字: 19 处
+    "ALGAETOPIA是一款设定于2060年的未来背景的严肃游戏，旨在服务于自然资" 12.0px 400 font=Inter color=rgba(0,0,0,1.00) pos=(13641,-4855)
+    "Community System Introduction" 40.0px 700 font=Inter color=rgba(0,0,0,1.00) pos=(11716,-3636)
+    "Research and Development Center:  Commit" 14.0px 700 font=Inter color=rgba(0,0,0,1.00) pos=(11716,-3489)
+    "Energy System:  Combines diverse clean e" 14.0px 700 font=Inter color=rgba(0,0,0,1.00) pos=(11716,-3332)
+    "In the subsequent game design, this char" 15.0px 500 font=Inter color=rgba(0,0,0,1.00) pos=(12291,-3507)
+    "Production System:  Includes essential p" 14.0px 700 font=Inter color=rgba(0,0,0,1.00) pos=(11718,-3200)
+    "Living System: Covers housing, healthcar" 14.0px 700 font=Inter color=rgba(0,0,0,1.00) pos=(11718,-3069)
+    "Waste Management System: Handles the cle" 14.0px 700 font=Inter color=rgba(0,0,0,1.00) pos=(11718,-2937)
+    "Transportation System:  Combines land an" 14.0px 700 font=Inter color=rgba(0,0,0,1.00) pos=(11718,-2805)
+    "Six core systems" 32.0px 700 font=Inter color=rgba(0,0,0,1.00) pos=(11716,-3548)
+    "entertainment" 13.0px 700 font=Inter color=rgba(167,255,163,1.00) pos=(12536,-3249)
+    "educational zones" 13.0px 700 font=Inter color=rgba(227,220,255,1.00) pos=(13130,-3219)
+    "administrative zones" 13.0px 700 font=Inter color=rgba(255,208,251,1.00) pos=(12351,-3195)
+    "parks" 13.0px 700 font=Inter color=rgba(255,197,197,1.00) pos=(13070,-3267)
+    "parks" 13.0px 700 font=Inter color=rgba(255,197,197,1.00) pos=(12683,-3262)
+    "social interaction" 13.0px 700 font=Inter color=rgba(244,255,168,1.00) pos=(13278,-3234)
+    "healthcare" 13.0px 700 font=Inter color=rgba(141,239,255,1.00) pos=(12947,-3198)
+    "The Macroalgae Cultivation Zone" 13.0px 700 font=Inter color=rgba(37,255,246,1.00) pos=(12772,-3309)
+    "Building Zoning Diagram" 12.0px 400 font=Inter color=rgba(0,0,0,1.00) pos=(13335,-2703)
+  图片: 2 处
+    ref=1f2333f94872 on Community System Introduction [1920x1080]
+    ref=67469582a2c1 on jpgdescribe_map_fog_topaz-exposure-color-sharpen 1 [1208x680]
+  椭圆/矩形/向量: 见详情
+
+========== 2131:1085 : Example: Construction in the Game ==========
+总节点 51
+  文字: 17 处
+    "ALGAETOPIA是一款设定于2060年的未来背景的严肃游戏，旨在服务于自然资" 12.0px 400 font=Inter color=rgba(0,0,0,1.00) pos=(15965,-4855)
+    "Example: Construction in the Game" 40.0px 700 font=Inter color=rgba(0,0,0,1.00) pos=(14025,-3606)
+    "The player's task is to design and const" 18.0px 400 font=Inter color=rgba(0,0,0,1.00) pos=(14025,-3522)
+    "Economic" 18.0px 700 font=Inter color=rgba(75,118,142,1.00) pos=(14128,-3243)
+    "Healthcare" 18.0px 700 font=Inter color=rgba(75,118,142,1.00) pos=(14128,-3141)
+    "Satisfaction" 18.0px 700 font=Inter color=rgba(75,118,142,1.00) pos=(14128,-3038)
+    "Population" 18.0px 700 font=Inter color=rgba(75,118,142,1.00) pos=(14419,-3242)
+    "Resident Needs" 18.0px 700 font=Inter color=rgba(75,118,142,1.00) pos=(14419,-3140)
+    "Industrial Structure" 18.0px 700 font=Inter color=rgba(75,118,142,1.00) pos=(14419,-3039)
+    "In this phase, the player must comprehen" 18.0px 400 font=Inter color=rgba(0,0,0,1.00) pos=(14032,-3399)
+    "For example, the player is currently bui" 16.0px 400 font=Inter color=rgba(0,0,0,1.00) pos=(14025,-2943)
+    "Energy Platform" 10.0px 700 font=Inter color=rgba(0,0,0,1.00) pos=(14202,-2741)
+    "Energy System" 10.0px 700 font=Inter color=rgba(0,0,0,1.00) pos=(14379,-2741)
+    "Production System" 10.0px 700 font=Inter color=rgba(0,0,0,1.00) pos=(14539,-2741)
+    "When the player completes the constructi" 18.0px 400 font=Inter color=rgba(0,0,0,1.00) pos=(14753,-3522)
+    "Based on observations of the resource ut" 18.0px 400 font=Inter color=rgba(0,0,0,1.00) pos=(14753,-2763)
+    "Construction Interface Diagram" 12.0px 400 font=Inter color=rgba(0,0,0,1.00) pos=(15589,-2773)
+  图片: 10 处
+    ref=1f2333f94872 on Example: Construction in the Game [1920x1080]
+    ref=aa12015346ba on image 197 [56x56]
+    ref=66897300c2ae on image 198 [53x53]
+    ref=e58a41c4af0f on Rectangle 79 [89x91]
+    ref=29c472f993e4 on image 190 [1059x596]
+    ref=c878df8b39c9 on image 199 [49x49]
+    ref=b11dc48346a9 on image 200 [52x52]
+    ref=67c1071754c7 on image 201 [57x57]
+  椭圆/矩形/向量: 见详情
+
+========== 2131:1141 : Construction in the Game2 ==========
+总节点 47
+  文字: 8 处
+    "ALGAETOPIA是一款设定于2060年的未来背景的严肃游戏，旨在服务于自然资" 12.0px 400 font=Inter color=rgba(0,0,0,1.00) pos=(18240,-4855)
+    "Example: Construction in the Game" 40.0px 700 font=Inter color=rgba(0,0,0,1.00) pos=(16300,-3606)
+    "With the continuous enhancement of energ" 18.0px 400 font=Inter color=rgba(0,0,0,1.00) pos=(16300,-3522)
+    "Upon the initial completion of the algae" 18.0px 400 font=Inter color=rgba(0,0,0,1.00) pos=(17241,-3489)
+    "During this phase, players can meticulou" 18.0px 400 font=Inter color=rgba(0,0,0,1.00) pos=(17232,-2903)
+    "For instance, the introduction of microa" 18.0px 400 font=Inter color=rgba(0,0,0,1.00) pos=(16300,-2898)
+    "Map Interface — Population Density" 12.0px 400 font=Inter color=rgba(0,0,0,1.00) pos=(17843,-2921)
+    "Construction Interface Diagram" 12.0px 400 font=Inter color=rgba(0,0,0,1.00) pos=(16947,-2921)
+  图片: 4 处
+    ref=1f2333f94872 on Construction in the Game2 [1920x1080]
+    ref=67c1071754c7 on image 201 [57x57]
+    ref=152a9befe880 on image 364 [861x484]
+    ref=979652a5a2ad on image 365 [861x484]
+  椭圆/矩形/向量: 见详情
+
+========== 2131:1194 : Develop New Building Units ==========
+总节点 18
+  文字: 6 处
+    "ALGAETOPIA是一款设定于2060年的未来背景的严肃游戏，旨在服务于自然资" 12.0px 400 font=Inter color=rgba(0,0,0,1.00) pos=(20739,-4855)
+    "Example: Developing New Building Units" 40.0px 700 font=Inter color=rgba(75,118,142,1.00) pos=(18791,-3588)
+    "With increased community funds, algal re" 20.0px 400 font=Inter color=rgba(0,0,0,1.00) pos=(19900,-3435)
+    "Clicking the image opens a popup display" 20.0px 400 font=Inter color=rgba(95,134,155,1.00) pos=(19329,-2857)
+    "Players can access the Development Cente" 16.0px 600 font=Inter color=rgba(75,118,142,1.00) pos=(18791,-3527)
+    "Development Center Purchase Page Schemat" 10.0px 400 font=Inter color=rgba(0,0,0,1.00) pos=(19822,-3410)
+  图片: 4 处
+    ref=1f2333f94872 on Develop New Building Units [1904x1072]
+    ref=b8547772a7c2 on Slide 16_9 - 49 (2) 1 [1020x576]
+    ref=1d080281378e on Frame 5 1 [639x360]
+    ref=0eff9df2c17a on 未命名的设计 (2) 2 [732x1072]
+  椭圆/矩形/向量: 见详情
+
+========== 2131:1214 : Data Report ==========
+总节点 27
+  文字: 11 处
+    "ALGAETOPIA是一款设定于2060年的未来背景的严肃游戏，旨在服务于自然资" 12.0px 400 font=Inter color=rgba(0,0,0,1.00) pos=(23222,-4855)
+    "The Data Report" 40.0px 700 font=Inter color=rgba(0,0,0,1.00) pos=(21328,-3602)
+    "  As players complete a series of game a" 16.0px 400 font=Inter color=rgba(0,0,0,1.00) pos=(24595,-3165)
+    "Upon the completion of each construction" 18.0px 700 font=Inter color=rgba(0,0,0,1.00) pos=(21365,-3484)
+    "This report, employing data visualizatio" 18.0px 400 font=Inter color=rgba(0,0,0,1.00) pos=(21365,-3020)
+    "Upon the completion of each construction" 18.0px 700 font=Inter color=rgba(0,0,0,1.00) pos=(21365,-3484)
+    "Regardless of whether the community cons" 18.0px 400 font=Inter color=rgba(0,0,0,1.00) pos=(22054,-2872)
+    "Prototype display" 16.0px 400 font=Inter color=rgba(0,0,0,1.00) pos=(21834,-3367)
+    "Data Report Interface" 12.0px 400 font=Inter color=rgba(0,0,0,1.00) pos=(22848,-2908)
+    "The report initially presents data close" 18.0px 400 font=Inter color=rgba(0,0,0,1.00) pos=(21360,-2880)
+    "Taking public welfare and economic indic" 18.0px 700 font=Inter color=rgba(0,0,0,1.00) pos=(21360,-2919)
+  图片: 3 处
+    ref=1f2333f94872 on Data Report [1904x1072]
+    ref=70abdb12ec19 on image 366 [973x547]
+    ref=508f94323f77 on SL_3 1 [457x305]
+  椭圆/矩形/向量: 见详情
+
+========== 2131:632 : Project Background ==========
+总节点 24
+  文字: 12 处
+    "ALGAETOPIA is an immersive serious game " 12.0px 400 font=Inter color=rgba(0,0,0,1.00) pos=(5961,-3474)
+    " As non-renewable energy sources deplete" 12.0px 400 font=Inter color=rgba(41,45,49,1.00) pos=(6259,-3130)
+    "By 2060,the consequences of global warmi" 12.0px 400 font=Inter color=rgba(41,45,49,1.00) pos=(6256,-3244)
+    "Concurrently, the extension of the human" 12.0px 400 font=Inter color=rgba(41,45,49,1.00) pos=(5987,-2946)
+    "An increasing number of individuals are " 12.0px 400 font=Inter color=rgba(41,45,49,1.00) pos=(5987,-2828)
+    "Project Background" 40.0px 700 font=Inter color=rgba(0,0,0,1.00) pos=(4870,-3565)
+    "Prototype display" 16.0px 400 font=Inter color=rgba(0,0,0,1.00) pos=(5656,-2829)
+    "About Algaetopia Game" 32.0px 700 font=Inter color=rgba(0,0,0,1.00) pos=(5961,-3529)
+    "Global warming and Sea levels rising " 18.0px 700 font=Inter color=rgba(0,0,0,1.00) pos=(6251,-3267)
+    "Algae as raw material" 18.0px 700 font=Inter color=rgba(0,0,0,1.00) pos=(6256,-3137)
+    "The issue of elder care is highlighted" 18.0px 700 font=Inter color=rgba(0,0,0,1.00) pos=(5985,-2986)
+    "Traditional concepts change " 18.0px 700 font=Inter color=rgba(0,0,0,1.00) pos=(5985,-2866)
+  图片: 4 处
+    ref=1f2333f94872 on Project Background [1920x1080]
+    ref=b35a41b1af8d on Mockup 1 [1168x755]
+    ref=b00579646078 on Group 170 1 [967x625]
+    ref=5e1ffae014f3 on image 196 [246x250]
+  椭圆/矩形/向量: 见详情
+
+========== 2131:661 : Game design philosophy ==========
+总节点 58
+  文字: 21 处
+    "Game design philosophy" 40.0px 700 font=Inter color=rgba(0,0,0,1.00) pos=(7195,-3565)
+    "It offers a new perspective for research" 16.0px 500 font=Inter color=rgba(0,0,0,1.00) pos=(8451,-3349)
+    "Not only does it provide players with a " 16.0px 500 font=Inter color=rgba(0,0,0,1.00) pos=(8450,-3061)
+    "By simulating various community operatio" 14.0px 400 font=Inter color=rgba(41,45,49,1.00) pos=(8451,-3238)
+    " It challenges conventional gerontologi" 14.0px 400 font=Inter color=rgba(41,45,49,1.00) pos=(8451,-2949)
+    "Interms of gameplay,sustainable developm" 14.0px 400 font=Inter color=rgba(41,45,49,1.00) pos=(7726,-3332)
+    "Exploring their potential for long-term " 14.0px 400 font=Inter color=rgba(41,45,49,1.00) pos=(7708,-2990)
+    " The game integrates sociological resear" 14.0px 400 font=Inter color=rgba(41,45,49,1.00) pos=(7215,-3302)
+    "Using a rigorously zoned modular system " 14.0px 400 font=Inter color=rgba(41,45,49,1.00) pos=(7213,-3073)
+    "The core design principle" 18.0px 500 font=Inter color=rgba(0,0,0,1.00) pos=(7724,-3248)
+    "Purpose of the game" 18.0px 400 font=Inter color=rgba(0,0,0,1.00) pos=(7707,-3018)
+    "Player positioning" 18.0px 500 font=Inter color=rgba(0,0,0,1.00) pos=(7213,-3310)
+    "Gameplay summary" 18.0px 500 font=Inter color=rgba(0,0,0,1.00) pos=(7213,-3100)
+    "Design philosophy" 18.0px 700 font=Inter color=rgba(0,0,0,1.00) pos=(7225,-3486)
+    "A serious game" 18.0px 700 font=Inter color=rgba(0,0,0,1.00) pos=(8170,-3322)
+    "Innovative background " 18.0px 700 font=Inter color=rgba(0,0,0,1.00) pos=(8172,-3032)
+    " An experimental platform" 18.0px 700 font=Inter color=rgba(0,0,0,1.00) pos=(8170,-3200)
+    "Profound world view " 18.0px 700 font=Inter color=rgba(0,0,0,1.00) pos=(8165,-2895)
+    "Design  Philosophy" 18.0px 600 font=Inter color=rgba(0,0,0,1.00) pos=(7515,-3121)
+    "Design Philosophy Diagram " 16.0px 400 font=Inter color=rgba(0,0,0,1.00) pos=(7682,-2861)
+    "Purpose and significance of the game" 16.0px 400 font=Inter color=rgba(0,0,0,1.00) pos=(8085,-3427)
+  图片: 2 处
+    ref=1f2333f94872 on Game design philosophy [1920x1080]
+    ref=b35a41b1af8d on Mockup 1 [1168x755]
+  椭圆/矩形/向量: 见详情
+
+========== 全文件用到的图 ==========
+共 51 个唯一 imageRef
+  1ed8dddfe65cd93f... -> https://s3-alpha-sig.figma.com/img/1ed8/dddf/e65cd93f2c7ea79af71bef553e9dcce4?Ex
+  aa12015346ba5ea0... -> https://s3-alpha-sig.figma.com/img/aa12/0153/46ba5ea0d8c9692174f64cfd71b7f8d2?Ex
+  e900d1ab9d62f6e2... -> https://s3-alpha-sig.figma.com/img/e900/d1ab/9d62f6e2657273e686fbd2a19bac16af?Ex
+  6e3b2e05a4321aac... -> https://s3-alpha-sig.figma.com/img/6e3b/2e05/a4321aacf8ee9fc3aac82da66afb40d6?Ex
+  1d080281378ee1ab... -> https://s3-alpha-sig.figma.com/img/1d08/0281/378ee1ab2dadbdeaede03b16a10be52a?Ex
+  5e1ffae014f32de1... -> https://s3-alpha-sig.figma.com/img/5e1f/fae0/14f32de190c0722a768a91e4a477b639?Ex
+  f6e4977271c53fc2... -> https://s3-alpha-sig.figma.com/img/f6e4/9772/71c53fc271921fb26e9ed93cd0d0834c?Ex
+  152a9befe8804876... -> https://s3-alpha-sig.figma.com/img/152a/9bef/e8804876762f154f645db82e448927b5?Ex
+  d2ffdbcb2cca033a... -> https://s3-alpha-sig.figma.com/img/d2ff/dbcb/2cca033a57b6066366d858670b108b02?Ex
+  e58a41c4af0fc195... -> https://s3-alpha-sig.figma.com/img/e58a/41c4/af0fc1954cb7c6411d7e0ae5c33790fc?Ex
+  cb38fa84bddcdf71... -> https://s3-alpha-sig.figma.com/img/cb38/fa84/bddcdf71d78eecad72badaba16b611a0?Ex
+  a77482596968b271... -> https://s3-alpha-sig.figma.com/img/a774/8259/6968b271fc18162d3d897642a2f82d1e?Ex
+  ab696eb6592ad294... -> https://s3-alpha-sig.figma.com/img/ab69/6eb6/592ad2940460aa4ee630aaf69b16f824?Ex
+  be491ed5c38ae151... -> https://s3-alpha-sig.figma.com/img/be49/1ed5/c38ae1513ce24b6af7eced47ed63fca0?Ex
+  1f2333f94872c992... -> https://s3-alpha-sig.figma.com/img/1f23/33f9/4872c992db50beb40eaf621ad54dcf50?Ex
+  5c166e509ad919be... -> https://s3-alpha-sig.figma.com/img/5c16/6e50/9ad919bed7c8009c829c52660cf27b80?Ex
+  85f205fc5cf002ee... -> https://s3-alpha-sig.figma.com/img/85f2/05fc/5cf002eeb5fd810f05c52c8ad57144f4?Ex
+  ae35315adddf0e32... -> https://s3-alpha-sig.figma.com/img/ae35/315a/dddf0e324b21b24fdb576e7750846826?Ex
+  66897300c2ae8538... -> https://s3-alpha-sig.figma.com/img/6689/7300/c2ae853813776bc1ce38b4e94f501393?Ex
+  70abdb12ec19efbb... -> https://s3-alpha-sig.figma.com/img/70ab/db12/ec19efbb92f81c2aa065c8bb2bed1655?Ex

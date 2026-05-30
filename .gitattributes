@@ -1,0 +1,8 @@
+# Use Git LFS for all heavy media files so the bare git history stays small.
+# The actual blobs are stored on GitHub's LFS server, only pointer files (1 KB)
+# go into git itself.
+public/cutscenes/*.mp4 filter=lfs diff=lfs merge=lfs -text
+public/audio/*.mp3      filter=lfs diff=lfs merge=lfs -text
+public/audio/*.wav      filter=lfs diff=lfs merge=lfs -text
+public/figma/*.jpg      filter=lfs diff=lfs merge=lfs -text
+public/figma/*.png      filter=lfs diff=lfs merge=lfs -text
